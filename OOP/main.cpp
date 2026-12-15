@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include "StreetVendor.h"
 using namespace std;
