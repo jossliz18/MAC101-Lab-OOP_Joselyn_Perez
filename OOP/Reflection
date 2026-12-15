@@ -1,1 +1,5 @@
-I would model a coffee shop using a class because I am interested in coffee shops and how they operate. I like how they offer different drinks and create comfortable places where people can relax, study, or spend time with others. A coffee shop has different characteristics, such as its name, location, menu, and daily sales goal. I could create multiple coffee shop objects using the same class, but each one could have different information. This would make it easier to organize information and manage different coffee shop locations in a program.
+I would model a coffee shop using a class because I am interested in coffee shops and how they operate. 
+I like how they offer different drinks and create comfortable places where people can relax, study, or spend time with others. 
+A coffee shop has different characteristics, such as its name, location, menu, and daily sales goal. 
+I could create multiple coffee shop objects using the same class, but each one could have different information. 
+This would make it easier to organize information and manage different coffee shop locations in a program.
