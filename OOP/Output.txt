@@ -1,0 +1,17 @@
+FIRST VENDOR
+Vendor Name: Bloom NYC
+Goods: Flowers and Bouquets
+Location: Union Square, Manhattan
+Daily Goal: $500
+
+SECOND VENDOR
+Vendor Name: Petal Corner
+Goods: Roses and Tulips
+Location: Chelsea, Manhattan
+Daily Goal: $400
+
+Relocation Columbus Circle, Manhattan: Successful Relocation
+Bloom NYC has successfully relocated to Columbus Circle, Manhattan.
+
+Relocation to Brooklyn: Denied Relocation
+Relocation denied. Vendors can only relocate within Manhattan.
