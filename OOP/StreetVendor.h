@@ -1,4 +1,3 @@
-
 #ifndef STREETVENDOR_H
 #define STREETVENDOR_H
 
